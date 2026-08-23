@@ -56,6 +56,10 @@ public class Supplier extends BaseEntity {
     private LocalDateTime contractTerminationDate;
     @Column(name = "address_br",nullable = false)
     @Embedded
+    @AttributeOverrides({
+            @AttributeOverride(name = "street", column = @Column(name = "address_street", nullable = false)),
+            @AttributeOverride(name = "city", column = @Column(name = "address_city", nullable = false))
+            // etc, conforme os campos reais de AddressBr
+    })
     private AddressBr addressBr;
-
 }
