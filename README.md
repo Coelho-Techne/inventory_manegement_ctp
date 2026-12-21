@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Storage — ERP SaaS
+#  Inventory Management
 
 ### Gestão de estoque, produtos e fornecedores para o seu negócio
 
