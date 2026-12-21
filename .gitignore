@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Implantacao: segredos e backups nunca vao para o repositorio ###
+deploy/**/.env
+deploy/**/secrets/
+deploy/**/backups/
