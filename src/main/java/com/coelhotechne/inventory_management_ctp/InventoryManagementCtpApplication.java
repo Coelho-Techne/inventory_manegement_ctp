@@ -1,13 +1,13 @@
-package com.coelhotechne.lo_storage_manager.erp_saas_storage;
+package com.coelhotechne.inventory_management_ctp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ErpSaasStorageApplication {
+public class InventoryManagementCtpApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ErpSaasStorageApplication.class, args);
+		SpringApplication.run(InventoryManagementCtpApplication.class, args);
 	}
 
 }
